@@ -56,6 +56,7 @@ public class StartInstallationChecker {
 			LOGGER.info("> Libs Folder set.");
 
 			// path successo
+			new EventManagerAllert().startEventCheck();
 			successCallback.CallbackFunction();
 		} else {
 			LOGGER.info("[Init - Phase 2] File not found, Libs will be searched for in User Home.");
